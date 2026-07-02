@@ -236,6 +236,44 @@ const Home = () => {
                     See the tools
                   </a>
                 </div>
+
+                <div style={{ display: 'flex', justifyContent: 'center', marginTop: '32px', marginBottom: '0px' }}>
+                  <div style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    backgroundColor: '#161618',
+                    border: '1px solid rgba(255, 255, 255, 0.08)',
+                    borderRadius: '30px',
+                    padding: '12px 32px',
+                    gap: '24px',
+                    flexWrap: 'wrap',
+                    maxWidth: '100%',
+                    boxShadow: '0 4px 20px rgba(0, 0, 0, 0.2)'
+                  }}>
+                    <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
+                      <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
+                      </svg>
+                      No prompt skills needed
+                    </div>
+                    <span style={{ color: '#52525b' }}>&bull;</span>
+                    <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
+                      <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
+                      </svg>
+                      Built for real marketing use
+                    </div>
+                    <span style={{ color: '#52525b' }}>&bull;</span>
+                    <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
+                      <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
+                      </svg>
+                      India & global pricing
+                    </div>
+                  </div>
+                </div>
+
                 <div className="inner-shape">
                   <Image
                     src={shapeOne}
@@ -283,43 +321,6 @@ const Home = () => {
                   borderRadius: '15px'
                 }}
               />
-              <div style={{ display: 'flex', justifyContent: 'center', marginTop: '40px', marginBottom: '10px' }}>
-                <div style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  backgroundColor: '#161618',
-                  border: '1px solid rgba(255, 255, 255, 0.08)',
-                  borderRadius: '30px',
-                  padding: '12px 32px',
-                  gap: '24px',
-                  flexWrap: 'wrap',
-                  maxWidth: '100%',
-                  boxShadow: '0 4px 20px rgba(0, 0, 0, 0.2)'
-                }}>
-                  <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
-                    <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
-                    </svg>
-                    No prompt skills needed
-                  </div>
-                  <span style={{ color: '#52525b' }}>&bull;</span>
-                  <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
-                    <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
-                    </svg>
-                    Built for real marketing use
-                  </div>
-                  <span style={{ color: '#52525b' }}>&bull;</span>
-                  <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
-                    <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
-                    </svg>
-                    India & global pricing
-                  </div>
-                </div>
-              </div>
-
             </div>
           </div>
         </div>
@@ -391,6 +392,17 @@ const Home = () => {
         </div>
       </div>
 
+      <div id="how-it-works" className="rainbow-advance-tab-area aiwave-bg-gradient rainbow-section-gap-big">
+        <div className="container">
+          <div className="html-tabs" data-tabs="true">
+            <AdvanceTab />
+          </div>
+        </div>
+        <div className="bg-shape">
+          <Image src={bgShape} width={630} height={879} alt="Bg Shape" />
+        </div>
+      </div>
+
       <div className="rainbow-service-area rainbow-section-gap rainbow-section-gapBottom-big">
         <div className="container">
           <div className="row">
@@ -412,17 +424,6 @@ const Home = () => {
           </div>
         </div>
         <ServiceStyleOne />
-      </div>
-
-      <div id="how-it-works" className="rainbow-advance-tab-area aiwave-bg-gradient rainbow-section-gap-big">
-        <div className="container">
-          <div className="html-tabs" data-tabs="true">
-            <AdvanceTab />
-          </div>
-        </div>
-        <div className="bg-shape">
-          <Image src={bgShape} width={630} height={879} alt="Bg Shape" />
-        </div>
       </div>
 
       <div className="rainbow-collobration-area rainbow-section-gap-big">
