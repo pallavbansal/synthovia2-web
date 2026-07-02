@@ -405,7 +405,7 @@ const Home = () => {
                   <span className="theme-gradient">Powering Content Worldwide</span>
                 </h4>
                 <h2 className="title mb--60">
-                  Why Synthovia <br /> Start Publishing
+                  Why Synthovia <br />
                 </h2>
               </div>
             </div>
