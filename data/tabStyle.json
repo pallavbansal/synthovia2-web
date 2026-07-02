@@ -55,60 +55,6 @@
       ]
     },
     {
-      "title": "Copy That Sells, Without the Blank Page.",
-      "desc": "",
-      "img": "/images/light/generator-img/copy-writing.png",
-      "imgLight": "/images/light/generator-img/copy-writing.png",
-      "menuId": "copywriting-assistant",
-      "text": "Copywriting Assistant",
-      "target": "copywriting-assistant",
-      "iconImg": "/images/icons/photo-g.png",
-      "iconClass": "fa-solid fa-file-text",
-      "isSelect": false,
-      "btnText": "Start Writing Copy",
-      "subItem": [
-        {
-          "text": "Long & Short-Form Copy"
-        },
-        {
-          "text": "Tone Control"
-        },
-        {
-          "text": "Conversion-Focused Structure"
-        },
-        {
-          "text": "Multiple Variants Per Generation"
-        }
-      ]
-    },
-    {
-      "title": "Scripts That Hold Attention From Hook to CTA.",
-      "desc": "",
-      "img": "/images/light/generator-img/script-writer.png",
-      "imgLight": "/images/light/generator-img/script-writer.png",
-      "menuId": "script-writing-generator",
-      "text": "Script Writer",
-      "target": "script-writing-generator",
-      "iconImg": "/images/icons/text-g.png",
-      "iconClass": "fa-solid fa-file-video",
-      "isSelect": false,
-      "btnText": "Write Your Next Script",
-      "subItem": [
-        {
-          "text": "Hook → Body → CTA Structure"
-        },
-        {
-          "text": "Short & Long-Form Support"
-        },
-        {
-          "text": "Tone & Pacing Control"
-        },
-        {
-          "text": "Story Arcs That Convert"
-        }
-      ]
-    },
-    {
       "title": "Emails People Actually Open. Newsletters They Actually Read.",
       "desc": "",
       "img": "/images/light/generator-img/email-newsletter.png",
@@ -136,6 +82,33 @@
       ]
     },
     {
+      "title": "Copy That Sells, Without the Blank Page.",
+      "desc": "",
+      "img": "/images/light/generator-img/copy-writing.png",
+      "imgLight": "/images/light/generator-img/copy-writing.png",
+      "menuId": "copywriting-assistant",
+      "text": "Copywriting Assistant",
+      "target": "copywriting-assistant",
+      "iconImg": "/images/icons/photo-g.png",
+      "iconClass": "fa-solid fa-file-text",
+      "isSelect": false,
+      "btnText": "Start Writing Copy",
+      "subItem": [
+        {
+          "text": "Long & Short-Form Copy"
+        },
+        {
+          "text": "Tone Control"
+        },
+        {
+          "text": "Conversion-Focused Structure"
+        },
+        {
+          "text": "Multiple Variants Per Generation"
+        }
+      ]
+    },
+    {
       "title": "Rank Higher Without the SEO Headache.",
       "desc": "",
       "img": "/images/light/generator-img/seo-generator.png",
@@ -159,6 +132,33 @@
         },
         {
           "text": "SEO-Friendly URL Slugs"
+        }
+      ]
+    },
+    {
+      "title": "Scripts That Hold Attention From Hook to CTA.",
+      "desc": "",
+      "img": "/images/light/generator-img/script-writer.png",
+      "imgLight": "/images/light/generator-img/script-writer.png",
+      "menuId": "script-story-writer-tool",
+      "text": "Script Writer",
+      "target": "script-story-writer-tool",
+      "iconImg": "/images/icons/text-g.png",
+      "iconClass": "fa-solid fa-file-video",
+      "isSelect": false,
+      "btnText": "Write Your Next Script",
+      "subItem": [
+        {
+          "text": "Hook → Body → CTA Structure"
+        },
+        {
+          "text": "Short & Long-Form Support"
+        },
+        {
+          "text": "Tone & Pacing Control"
+        },
+        {
+          "text": "Story Arcs That Convert"
         }
       ]
     }

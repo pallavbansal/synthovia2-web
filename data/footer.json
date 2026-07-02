@@ -10,12 +10,12 @@
               "text": "Ad Copy Generator"
             },
             {
-              "link": "/copywriting-assistant",
-              "text": "Copywriting Assistant"
-            },
-            {
               "link": "/caption-and-hastag-generator",
               "text": "Caption & Hashtag Generator"
+            },
+            {
+              "link": "/email-generator",
+              "text": "Email & Newsletter Generator"
             }
           ]
         }
@@ -25,8 +25,8 @@
           "title": "Tools",
           "innerItem": [
             {
-              "link": "/email-generator",
-              "text": "Email & Newsletter Generator"
+              "link": "/copywriting-assistant",
+              "text": "Copywriting Assistant"
             },
             {
               "link": "/seo-keyword-meta-tag-generator",
