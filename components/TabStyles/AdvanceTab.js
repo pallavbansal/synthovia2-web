@@ -17,7 +17,7 @@ const advanceTabStyles = `
   }
   .advance-tab-button .tab-button {
     display: block !important;
-    padding: 24px !important;
+    padding: 20px !important;
     border-radius: 16px !important;
     background: #161618 !important;
     border: 1px solid rgba(255, 255, 255, 0.05) !important;
@@ -39,16 +39,16 @@ const advanceTabStyles = `
     display: none !important;
   }
   .advance-tab-button .tab-button .title {
-    font-size: 18px !important;
+    font-size: 16px !important;
     font-weight: 600 !important;
     margin: 0 !important;
     color: #ffffff !important;
   }
   .advance-tab-button .tab-button p {
-    font-size: 14px !important;
+    font-size: 13px !important;
     color: #9ca3af !important;
     margin: 0 !important;
-    line-height: 1.4 !important;
+    line-height: 1.5 !important;
   }
 `;
 
@@ -153,8 +153,8 @@ const AdvanceTab = () => {
                         aria-controls={`${list.tabId}-${i + 1}`}
                         aria-selected={list.isSelect}
                       >
-                        <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-                          <span className="theme-gradient" style={{ fontSize: '24px', fontWeight: '700', lineHeight: '1' }}>
+                        <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+                          <span className="theme-gradient" style={{ fontSize: '18px', fontWeight: '700', lineHeight: '1' }}>
                             0{i + 1}
                           </span>
                           <h4 className="title">
