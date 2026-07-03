@@ -236,37 +236,30 @@ const Home = () => {
                     See the tools
                   </a>
                 </div>
-
+                {/* // description */}
                 <div style={{ display: 'flex', justifyContent: 'center', marginTop: '32px', marginBottom: '0px' }}>
                   <div style={{
                     display: 'inline-flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    backgroundColor: '#161618',
-                    border: '1px solid rgba(255, 255, 255, 0.08)',
-                    borderRadius: '30px',
-                    padding: '12px 32px',
-                    gap: '24px',
+                    gap: '32px',
                     flexWrap: 'wrap',
-                    maxWidth: '100%',
-                    boxShadow: '0 4px 20px rgba(0, 0, 0, 0.2)'
+                    maxWidth: '100%'
                   }}>
-                    <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
-                      <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <div style={{ display: 'flex', alignItems: 'center', color: '#9ca3af', fontSize: '15px', fontWeight: '500' }}>
+                      <svg style={{ width: '16px', height: '16px', color: '#c77dff', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
                       </svg>
                       No prompt skills needed
                     </div>
-                    <span style={{ color: '#52525b' }}>&bull;</span>
-                    <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
-                      <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <div style={{ display: 'flex', alignItems: 'center', color: '#9ca3af', fontSize: '15px', fontWeight: '500' }}>
+                      <svg style={{ width: '16px', height: '16px', color: '#c77dff', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
                       </svg>
                       Built for real marketing use
                     </div>
-                    <span style={{ color: '#52525b' }}>&bull;</span>
-                    <div style={{ display: 'flex', alignItems: 'center', color: '#e4e4e7', fontSize: '15px', fontWeight: '500' }}>
-                      <svg style={{ width: '16px', height: '16px', color: '#10b981', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <div style={{ display: 'flex', alignItems: 'center', color: '#9ca3af', fontSize: '15px', fontWeight: '500' }}>
+                      <svg style={{ width: '16px', height: '16px', color: '#c77dff', marginRight: '8px' }} fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
                       </svg>
                       India & global pricing
@@ -343,29 +336,7 @@ const Home = () => {
         </div>
       </div>
 
-      {/* <div className="rainbow-brand-area rainbow-section-gap">
-        <div className="container">
-          <div className="row">
-            <div className="col-lg-12">
-              <div
-                className="section-title rating-title text-center sal-animate"
-                data-sal="slide-up"
-                data-sal-duration="700"
-                data-sal-delay="100"
-              >
-                <p className="b1 mb--0 small-title">
-                  truest 800,000+ HIGHLY PRODUCTIVE Company
-                </p>
-              </div>
-            </div>
-          </div>
-          <div className="row">
-            <div className="col-lg-12 mt--10">
-              <BrandList />
-            </div>
-          </div>
-        </div>
-      </div> */}
+
 
       <div id="features" className="rainbow-service-area rainbow-section-gap">
         <div className="container">
@@ -392,7 +363,7 @@ const Home = () => {
         </div>
       </div>
 
-      <div id="how-it-works" className="rainbow-advance-tab-area aiwave-bg-gradient rainbow-section-gap-big">
+      <div id="how-it-works" className="rainbow-advance-tab-area aiwave-bg-gradient rainbow-section-gap-big" style={{ background: 'transparent' }}>
         <div className="container">
           <div className="html-tabs" data-tabs="true">
             <AdvanceTab />

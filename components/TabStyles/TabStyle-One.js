@@ -36,6 +36,24 @@ const mobileStyles = `
     .img-bg-shape::after {
       display: none !important;
     }
+    .generator-tab-defalt .nav-link {
+      height: auto !important;
+      min-height: 58px !important;
+      padding: 4px 8px !important;
+    }
+    .generator-tab-defalt button span {
+      height: auto !important;
+      min-height: 50px !important;
+      padding-top: 4px !important;
+      padding-bottom: 4px !important;
+      align-items: center !important;
+      line-height: 1.2 !important;
+      text-align: left !important;
+      white-space: normal !important;
+    }
+    .generator-tab-defalt button span .credits-tool-icon {
+      flex-shrink: 0 !important;
+    }
   }
 `;
 
