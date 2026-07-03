@@ -379,16 +379,17 @@ const Home = () => {
           <div className="row">
             <div className="col-lg-12">
               <div
-                className="section-title text-left"
+                className="section-title text-center"
                 data-sal="slide-up"
                 data-sal-duration="400"
                 data-sal-delay="150"
               >
                 <h4 className="subtitle">
-                  <span className="theme-gradient">Powering Content Worldwide</span>
+                  <span className="theme-gradient">WHY SYNTHOVIA</span>
                 </h4>
                 <h2 className="title mb--60">
-                  Why Synthovia <br />
+                  Why it actually <br />
+                  <span className="theme-gradient">saves you time</span>
                 </h2>
               </div>
             </div>
