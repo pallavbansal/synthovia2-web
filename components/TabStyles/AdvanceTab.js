@@ -26,6 +26,7 @@ const advanceTabStyles = `
     text-align: left !important;
     text-decoration: none !important;
     position: relative !important;
+    font-family: var(--font-primary) !important;
   }
   .advance-tab-button .tab-button:hover {
     border-color: rgba(255, 255, 255, 0.15) !important;
@@ -39,16 +40,21 @@ const advanceTabStyles = `
     display: none !important;
   }
   .advance-tab-button .tab-button .title {
-    font-size: 16px !important;
+    font-size: 20px !important;
     font-weight: 600 !important;
     margin: 0 !important;
     color: #ffffff !important;
+    font-family: var(--font-primary) !important;
   }
   .advance-tab-button .tab-button p {
-    font-size: 13px !important;
+    font-size: 16px !important;
     color: #9ca3af !important;
     margin: 0 !important;
     line-height: 1.5 !important;
+    font-family: var(--font-primary) !important;
+  }
+  .advance-tab-button .tab-button .theme-gradient {
+    font-family: var(--font-primary) !important;
   }
 `;
 
@@ -154,7 +160,7 @@ const AdvanceTab = () => {
                         aria-selected={list.isSelect}
                       >
                         <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                          <span className="theme-gradient" style={{ fontSize: '18px', fontWeight: '700', lineHeight: '1' }}>
+                          <span className="theme-gradient" style={{ fontSize: '20px', fontWeight: '700', lineHeight: '1' }}>
                             0{i + 1}
                           </span>
                           <h4 className="title">
