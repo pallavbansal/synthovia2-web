@@ -7,9 +7,30 @@ import FooterData from "../../data/footer.json";
 import logo from "../../public/images/logo/logo.png";
 import FooterProps from "./FooterProps";
 
+const footerStyles = `
+  .footer-tools-container {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+  }
+  @media (max-width: 767px) {
+    .footer-tools-container {
+      flex-direction: column !important;
+      gap: 15px !important;
+    }
+    .footer-tools-container ul {
+      min-width: unset !important;
+      width: 100% !important;
+    }
+  }
+`;
+
 const Footer = () => {
   return (
     <>
+      <style dangerouslySetInnerHTML={{ __html: footerStyles }} />
       <footer className="rainbow-footer footer-style-default footer-style-3 position-relative">
         <div className="footer-top">
           <div className="container">
@@ -55,7 +76,7 @@ const Footer = () => {
                         <div className="widget-menu-bottom">
                           <h4 className="title">Tools</h4>
                           <div className="inner">
-                            <div style={{ display: "flex", flexDirection: "row", gap: "40px", flexWrap: "nowrap", alignItems: "flex-start" }}>
+                            <div className="footer-tools-container">
                               <ul className="footer-link link-hover" style={{ margin: 0, padding: 0, listStyle: "none", minWidth: "180px", flex: "0 0 auto" }}>
                                 {firstColumnItems.map((inner, i) => (
                                   <li key={i}>
