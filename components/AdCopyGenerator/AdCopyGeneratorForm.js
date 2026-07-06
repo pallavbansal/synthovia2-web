@@ -1471,7 +1471,7 @@ const AdCopyGeneratorForm = () => {
 
                         <div style={{ padding: '24px' }}>
                             <form onSubmit={handleSubmit}>
-                                <div className="row g-4">
+                                <div className="row gx-4 generator-row">
                                     {/* Main (non-advanced) fields */}
                                     {!formData.showAdvanced && (
                                         <>
@@ -2143,7 +2143,7 @@ const AdCopyGeneratorForm = () => {
 
                                     )}
                                     {/* Advanced Features Toggle */}
-                                    <div className="col-12" style={{ margin: '16px 0' }}>
+                                    <div className="col-12">
                                         <ToggleButton showAdvanced={formData.showAdvanced} onToggle={toggleAdvanced} />
                                     </div>
 
@@ -2385,7 +2385,7 @@ const AdCopyGeneratorForm = () => {
                                     )}
 
                                     {/* Submit Button */}
-                                    <div className="col-12 mt-4">
+                                    <div className="col-12">
                                         <div style={{ display: 'flex', gap: '12px' }}>
                                             <button
                                                 type="button"

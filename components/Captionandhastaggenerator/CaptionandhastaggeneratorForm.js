@@ -1173,21 +1173,20 @@ const Captionandhastaggeneratorform = () => {
     };
 
     // --- Layout Helpers (Unchanged) ---
-    const COLUMN_GAP = '20px';
+    const COLUMN_GAP = 'var(--generator-gap-y)';
     const twoColContainerStyle = {
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'space-between',
-        gap: COLUMN_GAP,
-        marginBottom: '8px',
+        rowGap: 'var(--generator-gap-y)',
+        columnGap: '16px',
         width: '100%'
     };
     const colHalfStyle = {
-        flex: '1 1 calc(50% - 10px)',
+        flex: '1 1 calc(50% - 8px)',
     };
     const colFullStyle = {
         width: '100%',
-        marginBottom: '8px',
     };
 
 
@@ -2118,7 +2117,7 @@ const Captionandhastaggeneratorform = () => {
                             )}
 
                             {/* Submit Button (Full Width Footer) */}
-                            <div style={{ width: '100%', marginTop: '24px' }}>
+                            <div style={{ width: '100%' }}>
                                 <div style={{ display: 'flex', gap: '12px' }}>
                                     <button
                                         type="button"

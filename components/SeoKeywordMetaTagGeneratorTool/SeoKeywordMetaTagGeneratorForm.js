@@ -1715,7 +1715,7 @@ const SeoKeywordMetaTagGeneratorForm = () => {
 
           <div style={{ padding: "32px" }}>
             <form onSubmit={handleSubmit}>
-              <div className="row g-4">
+              <div className="row g-4 generator-row">
                 {!showAdvanced && (
                   <>
                     <div className="col-12">
@@ -2009,7 +2009,7 @@ const SeoKeywordMetaTagGeneratorForm = () => {
                 </>
               )}
 
-                <div className="col-12" style={{ marginTop: "12px" }}>
+                <div className="col-12">
                   <div style={{ display: "flex", gap: "12px" }}>
                     <button
                       type="button"
