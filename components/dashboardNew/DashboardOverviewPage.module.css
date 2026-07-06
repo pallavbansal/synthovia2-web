@@ -759,3 +759,10 @@
     height: 140px;
   }
 }
+
+@media (max-width: 767px) {
+  .leftCol {
+    display: none;
+  }
+}
+

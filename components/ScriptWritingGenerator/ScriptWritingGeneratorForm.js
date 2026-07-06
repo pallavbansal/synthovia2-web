@@ -666,7 +666,7 @@ const ScriptWritingGeneratorForm = () => {
             <div style={styles.card}>
                 <div style={{ padding: '24px' }}>
                     <form onSubmit={handleSubmit}>
-                        <div className="row g-4">
+                        <div className="row g-4 generator-row">
                             <div className="col-12">
                                 <div style={styles.formGroup}>
                                     <label htmlFor="scriptTitle" style={styles.label}>
@@ -1491,7 +1491,7 @@ const ScriptWritingGeneratorForm = () => {
                             {/* Advanced Section Toggle */}
                             <hr style={{ width: '100%', border: 'none', borderTop: '1px solid #1e293b', margin: '5px 0' }} />
 
-                            <div className="col-12" style={{ margin: '16px 0' }}>
+                            <div className="col-12">
                                 <ToggleButton showAdvanced={formData.showAdvanced} onToggle={toggleAdvanced} />
                             </div>
 
@@ -1519,7 +1519,7 @@ const ScriptWritingGeneratorForm = () => {
                             )}
 
                             {/* Submit Buttons */}
-                            <div className="col-12 mt-4">
+                            <div className="col-12">
                                 <div style={{ display: 'flex', gap: '12px' }}>
                                     <button
                                         type="button"

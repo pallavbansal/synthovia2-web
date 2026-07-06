@@ -14,7 +14,7 @@ const Copyright = () => {
                     <Link href="/privacy-policy">Privacy Policy</Link>
                   </li>
                   <li>
-                    <Link href="/terms-policy">Terms And Condition</Link>
+                    <Link href="/terms-policy">Terms And Conditions</Link>
                   </li>
                   {/* <li>
                     <Link href="/contact">Contact Us</Link>

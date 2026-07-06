@@ -1527,21 +1527,20 @@ const CopywritingAssistantForm = () => {
     };
 
     // --- Layout Helpers (Unchanged) ---
-    const COLUMN_GAP = '20px';
+    const COLUMN_GAP = 'var(--generator-gap-y)';
     const twoColContainerStyle = {
         display: 'flex',
         flexWrap: 'wrap',
         justifyContent: 'space-between',
-        gap: COLUMN_GAP,
-        // marginBottom: '20px',
+        rowGap: 'var(--generator-gap-y)',
+        columnGap: '16px',
         width: '100%'
     };
     const colHalfStyle = {
-        flex: '1 1 calc(50% - 10px)',
+        flex: '1 1 calc(50% - 8px)',
     };
     const colFullStyle = {
         width: '100%',
-        // marginBottom: '20px',
     };
 
     // Helper function for radio buttons in the advanced section
@@ -1609,7 +1608,7 @@ const CopywritingAssistantForm = () => {
             <div style={styles.card}>
                 <div style={{ padding: '24px' }}>
                     <form onSubmit={handleSubmit}>
-                        <div className="row g-4">
+                        <div className="row g-4 generator-row">
                             {/* Main (non-advanced) fields */}
                             {!formData.showAdvanced && (
                                 <>
@@ -2482,7 +2481,7 @@ const CopywritingAssistantForm = () => {
                             )}
 
                             {/* Submit Button */}
-                            <div className="col-12" style={{ marginTop: '20px', display: 'flex', gap: '12px' }}>
+                            <div className="col-12" style={{ display: 'flex', gap: '12px' }}>
                                 <button
                                     type="button"
                                     style={{ ...styles.btn, ...styles.btnOutline, marginRight: '10px' }}

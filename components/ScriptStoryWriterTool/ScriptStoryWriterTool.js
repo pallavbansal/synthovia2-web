@@ -1466,7 +1466,7 @@ const ScriptStoryWriterTool = () => {
                                 <div style={styles.card}>
                                     <div style={{ padding: '24px' }}>
                                         <form onSubmit={handleSubmit}>
-                                            <div className="row g-4">
+                                            <div className="row g-4 generator-row">
                                                 {/* Main (non-advanced) fields */}
                                                 {!formData.showAdvanced && (
                                                     <>
@@ -2287,7 +2287,7 @@ const ScriptStoryWriterTool = () => {
                                                 )}
 
                                                 {/* Submit Buttons */}
-                                                <div className="col-12 mt-4">
+                                                <div className="col-12">
                                                     <div style={{ display: 'flex', gap: '12px' }}>
                                                         <button
                                                             type="button"

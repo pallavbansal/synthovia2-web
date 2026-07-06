@@ -9,11 +9,11 @@ import { getAuthHeader } from "@/utils/auth";
 import styles from "../settings/SettingsPage.module.css";
 
 const TOOL_TABS = [
-  { key: "ad_copy", label: "Ad Copy" },
-  { key: "copywriting", label: "Copywriting" },
-  { key: "caption_hashtag", label: "Caption & Hashtag" },
-  { key: "email_newsletter", label: "Email Newsletter" },
-  { key: "seo_keyword", label: "SEO Keyword" },
+  { key: "ad_copy", label: "Ad Copy Generator" },
+  { key: "caption_hashtag", label: "Caption & Hashtag Generator" },
+  { key: "email_newsletter", label: "Email & Newsletter Generator" },
+  { key: "copywriting", label: "Copywriting Assistant" },
+  { key: "seo_keyword", label: "SEO & Keyword Generator" },
   { key: "script_writer", label: "Script Writer" },
 ];
 
@@ -286,7 +286,7 @@ const ToolHistoryPage = () => {
     return TOOL_TABS.reduce((acc, t) => {
       acc[t.key] = {
         page: 1,
-        perPage: 100,
+        perPage: 25,
         total: null,
         totalPages: null,
       };
@@ -384,9 +384,9 @@ const ToolHistoryPage = () => {
   };
 
   const fetchToolHistory = async (toolKey, overrides = {}) => {
-    const current = paginationByTool?.[toolKey] || { page: 1, perPage: 100 };
+    const current = paginationByTool?.[toolKey] || { page: 1, perPage: 25 };
     const requestedPage = overrides.page ?? current.page ?? 1;
-    const requestedPerPage = overrides.perPage ?? current.perPage ?? 100;
+    const requestedPerPage = overrides.perPage ?? current.perPage ?? 25;
     const from = normalizeDateParam(overrides.from ?? historyDateFilter?.from);
     const to = normalizeDateParam(overrides.to ?? historyDateFilter?.to);
     const url = getHistoryUrlForTool(toolKey, { page: requestedPage, perPage: requestedPerPage, from, to });
@@ -458,13 +458,13 @@ const ToolHistoryPage = () => {
 
   const activeToolLabel = toolTabs.find((t) => t.key === activeToolTab)?.label;
   const retry = () => fetchToolHistory(activeToolTab);
-  const paging = paginationByTool?.[activeToolTab] || { page: 1, perPage: 100, totalPages: null, total: null };
+  const paging = paginationByTool?.[activeToolTab] || { page: 1, perPage: 25, totalPages: null, total: null };
   const canPrev = !historyState.loading && (paging.page || 1) > 1;
   const canNext =
     !historyState.loading &&
     (paging.totalPages != null
       ? (paging.page || 1) < paging.totalPages
-      : Array.isArray(historyState.items) && historyState.items.length === (paging.perPage || 100));
+      : Array.isArray(historyState.items) && historyState.items.length === (paging.perPage || 25));
 
   const handlePrev = () => {
     if (!canPrev) return;
@@ -488,7 +488,7 @@ const ToolHistoryPage = () => {
 
   const handlePerPageChange = (e) => {
     const nextPerPage = Number(e.target.value);
-    const perPage = Number.isFinite(nextPerPage) && nextPerPage > 0 ? nextPerPage : 100;
+    const perPage = Number.isFinite(nextPerPage) && nextPerPage > 0 ? nextPerPage : 25;
     const resetPage = 1;
 
     setPaginationByTool((prev) => ({
@@ -605,7 +605,7 @@ const ToolHistoryPage = () => {
 
                 <label className={styles.muted} style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
                   Per page
-                  <select className={styles.select} value={paging.perPage || 100} onChange={handlePerPageChange}>
+                  <select className={styles.select} value={paging.perPage || 25} onChange={handlePerPageChange}>
                     <option value={10}>10</option>
                     <option value={25}>25</option>
                     <option value={50}>50</option>

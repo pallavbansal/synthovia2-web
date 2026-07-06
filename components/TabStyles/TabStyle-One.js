@@ -6,6 +6,21 @@ import TabData from "../../data/tabStyle.json";
 import { useAppContext } from "@/context/Context";
 
 const mobileStyles = `
+  @media (min-width: 768px) {
+    .generator-tab-defalt .nav-link {
+      width: 340px !important;
+      display: flex !important;
+      justify-content: center !important;
+      align-items: center !important;
+      padding: 2px !important;
+    }
+    .generator-tab-defalt button span {
+      width: 100% !important;
+      white-space: nowrap !important;
+      justify-content: flex-start !important;
+      padding-left: 24px !important;
+    }
+  }
   @media (max-width: 767px) {
     .mobile-img-enhance {
       width: 100% !important;
@@ -98,7 +113,7 @@ const TabStyleOne = () => {
                           height={24}
                           alt="Vedio Generator Icon"
                         /> */}
-                        <div className="credits-tool-icon" style={{ fontSize: "15px !important", width: "40px !important", height: "40px !important", marginBottom: "0px !important" }}>
+                        <div className="credits-tool-icon" style={{ fontSize: "15px", width: "40px", height: "40px", marginBottom: "0px", display: "flex", justifyContent: "center", alignItems: "center", flexShrink: 0 }}>
                           <i className={data.iconClass}></i>
                         </div>
                         {data.text}
