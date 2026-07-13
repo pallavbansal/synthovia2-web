@@ -254,7 +254,9 @@ const VariantModalContent = ({
                                     }}
                                     onClick={() => toggleExpand(index)}
                                 >
-                                    <span style={{flexGrow: 1, minWidth: 0}}>Variant {index + 1}: {inputs.platform?.value} ({inputs.placement?.value})</span>
+                                    <span style={{flexGrow: 1, minWidth: 0}}>
+                                        {`Variant ${index + 1}${inputs.platform?.value || inputs.placement?.value ? ': ' : ''}${inputs.platform?.value || ''}${inputs.placement?.value ? ` (${inputs.placement.value})` : ''}`}
+                                    </span>
 
                                     {isVariantStreaming && (!contentToRender || contentToRender.trim().length === 0) && (
                                         <span style={{ fontSize: '12px', color: '#64748b' }}>
@@ -352,7 +354,7 @@ const VariantModalContent = ({
                             // ENFORCE GLOBAL LOCK: Close Modal Button
                             disabled={isUILocked}
                         >
-                            Close Modal
+                            Close
                         </button>
                     </div>
                 </div>

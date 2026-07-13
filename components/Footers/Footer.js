@@ -15,6 +15,9 @@ const footerStyles = `
     flex-wrap: nowrap;
     align-items: flex-start;
   }
+  .rainbow-footer-widget .footer-link li:first-child {
+    margin-top: 0 !important;
+  }
   @media (max-width: 767px) {
     .footer-tools-container {
       flex-direction: column !important;
