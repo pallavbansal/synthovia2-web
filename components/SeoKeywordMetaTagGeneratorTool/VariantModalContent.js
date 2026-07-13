@@ -575,7 +575,7 @@ const VariantModalContent = ({
               }}
               disabled={isUILocked}
             >
-              Close Modal
+              Close
             </button>
           </div>
         </div>

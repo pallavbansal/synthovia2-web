@@ -324,8 +324,12 @@ const VariantModalContent = ({
 
                         // Safely access copywriting fields
                         const displayUseCase = inputs?.use_case?.value || 'Content';
-                        const displayLanguage = inputs?.language?.value || 'N/A';
-                        const displayTone = inputs?.tone_of_voice?.value || 'N/A';
+                        const displayLanguage = inputs?.language?.value || '';
+                        const displayTone = inputs?.tone_of_voice?.value || '';
+                        const subParts = [];
+                        if (displayLanguage && displayLanguage !== 'N/A') subParts.push(displayLanguage);
+                        if (displayTone && displayTone !== 'N/A') subParts.push(displayTone);
+                        const subInfo = subParts.length > 0 ? ` (${subParts.join(', ')})` : '';
 
                         return (
                             <div key={variant.id || index} style={{
@@ -349,7 +353,7 @@ const VariantModalContent = ({
                                 >
                                     {/* FIX APPLIED HERE: Use Copywriting Assistant Keys */}
                                     <span style={{flexGrow: 1, minWidth: 0}}>
-                                        Variant {index + 1}: {displayUseCase} ({displayLanguage}, {displayTone})
+                                        Variant {index + 1}: {displayUseCase}{subInfo}
                                     </span>
                                     
                                     <div 
@@ -439,7 +443,7 @@ const VariantModalContent = ({
                             // ENFORCE GLOBAL LOCK: Close Modal Button
                             disabled={isUILocked}
                         >
-                            Close Modal
+                            Close
                         </button>
                     </div>
                 </div>
