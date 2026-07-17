@@ -2042,7 +2042,7 @@ const EmailNewsletterGenerator = () => {
                                         </div>
                                     </div>
 
-                                    <div className="col-12">
+                                    <div className="col-md-6">
                                         <div style={styles.formGroup}>
                                             <label htmlFor="complianceNotes" style={styles.label}>
                                                 Compliance / Restrictions (Optional)

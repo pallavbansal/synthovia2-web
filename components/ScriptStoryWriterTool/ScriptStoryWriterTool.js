@@ -1768,9 +1768,11 @@ const ScriptStoryWriterTool = () => {
                                                                     maxLength={150}
                                                                     required={formData.targetAudience.length === 0}
                                                                 />
-                                                                <div style={styles.charCount}>{audienceInput.length}/150 characters</div>
-                                                                <div style={{ ...styles.charCount, textAlign: 'left', color: formData.targetAudience.length >= 15 ? '#ef4444' : '#f8fafc' }}>
-                                                                    {formData.targetAudience.length}/15 tags added
+                                                                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                                                                    <div style={{ ...styles.charCount, textAlign: 'left', color: formData.targetAudience.length >= 15 ? '#ef4444' : '#f8fafc', marginTop: '0' }}>
+                                                                        {formData.targetAudience.length}/15 tags added
+                                                                    </div>
+                                                                    <div style={{ ...styles.charCount, marginTop: '0' }}>{audienceInput.length}/150 characters</div>
                                                                 </div>
                                                             </div>
                                                         </div>

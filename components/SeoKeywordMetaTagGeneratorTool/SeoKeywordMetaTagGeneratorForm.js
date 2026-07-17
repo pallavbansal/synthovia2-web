@@ -118,7 +118,7 @@ const PredefinedCustom = ({
   };
 
   return (
-    <Labeled label={label} required={required} help={help} styles={styles}>
+    <Labeled label={label} required={required} styles={styles}>
       <div style={styles.radioGroup}>
         <label style={styles.radioItem}>
           <input
@@ -143,22 +143,25 @@ const PredefinedCustom = ({
       </div>
 
       {mode === "predefined" ? (
-        <select
-          style={{ ...styles.select, marginTop: "8px" }}
-          value={formData[valueKey]}
-          onChange={(e) => setFormData((p) => ({ ...p, [valueKey]: e.target.value }))}
-          required={required}
-        >
-          {(Array.isArray(options) ? options : []).map((o) => {
-            const key = typeof o === "string" ? o : o?.key;
-            const label = typeof o === "string" ? o : o?.label;
-            return (
-              <option key={key} value={key}>
-                {label}
-              </option>
-            );
-          })}
-        </select>
+        <>
+          <select
+            style={{ ...styles.select, marginTop: "8px" }}
+            value={formData[valueKey]}
+            onChange={(e) => setFormData((p) => ({ ...p, [valueKey]: e.target.value }))}
+            required={required}
+          >
+            {(Array.isArray(options) ? options : []).map((o) => {
+              const key = typeof o === "string" ? o : o?.key;
+              const label = typeof o === "string" ? o : o?.label;
+              return (
+                <option key={key} value={key}>
+                  {label}
+                </option>
+              );
+            })}
+          </select>
+          {help ? <div style={{ marginTop: "6px", fontSize: "12px", color: "#94a3b8" }}>{help}</div> : null}
+        </>
       ) : (
         <>
           <input
@@ -170,11 +173,14 @@ const PredefinedCustom = ({
             {...(customInputProps || {})}
             maxLength={customInputProps?.maxLength || 150}
           />
-          {customInputProps?.type !== "number" && (
-            <div style={styles.charCount}>
-              {formData[customKey].length}/{customInputProps?.maxLength || 150}
-            </div>
-          )}
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '6px' }}>
+            <div style={{ fontSize: "12px", color: "#94a3b8" }}>{help}</div>
+            {customInputProps?.type !== "number" && (
+              <div style={{ ...styles.charCount, marginTop: 0 }}>
+                {formData[customKey].length}/{customInputProps?.maxLength || 150} characters
+              </div>
+            )}
+          </div>
         </>
       )}
     </Labeled>
@@ -1609,9 +1615,11 @@ const SeoKeywordMetaTagGeneratorForm = () => {
               inputMode="text"
               maxLength={maxLength}
             />
-            <div style={styles.charCount}>{inputValue.length}/{maxLength} characters</div>
-            <div style={{ ...styles.charCount, textAlign: 'left', color: tags.length >= maxTags ? '#ef4444' : '#f8fafc' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '6px' }}>
+              <div style={{ ...styles.charCount, textAlign: 'left', color: tags.length >= maxTags ? '#ef4444' : '#f8fafc', marginTop: 0 }}>
                 {tags.length}/{maxTags} tags added
+              </div>
+              <div style={{ ...styles.charCount, marginTop: 0 }}>{inputValue.length}/{maxLength} characters</div>
             </div>
 
             {showSuggestions && (
@@ -1837,7 +1845,7 @@ const SeoKeywordMetaTagGeneratorForm = () => {
                       required
                       help="High volume = reach. Low = niche."
                       styles={styles}
-                      colClass="col-12"
+                      colClass="col-12 col-md-6"
                     >
                       <select
                         style={styles.select}
@@ -1927,7 +1935,7 @@ const SeoKeywordMetaTagGeneratorForm = () => {
                   />
 
 
-                  <Labeled label="Brand / Website Name" required={false} help="Your brand name for branded keywords." styles={styles}>
+                  <Labeled label="Brand / Website Name" required={false} styles={styles}>
                     <input
                       style={styles.input}
                       value={formData.brandName}
@@ -1935,10 +1943,13 @@ const SeoKeywordMetaTagGeneratorForm = () => {
                       placeholder="e.g., Synthovia"
                       maxLength={150}
                     />
-                    <div style={styles.charCount}>{formData.brandName.length}/150 characters</div>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '6px' }}>
+                      <div style={{ fontSize: "12px", color: "#94a3b8" }}>Your brand name for branded keywords.</div>
+                      <div style={{ ...styles.charCount, marginTop: 0 }}>{formData.brandName.length}/150 characters</div>
+                    </div>
                   </Labeled>
 
-                  <Labeled label="Competitor URL / Reference Page" required={false} help="A page to benchmark keywords against." styles={styles}>
+                  <Labeled label="Competitor URL / Reference Page" required={false} styles={styles}>
                     <input
                       style={styles.input}
                       value={formData.competitorUrl}
@@ -1946,7 +1957,10 @@ const SeoKeywordMetaTagGeneratorForm = () => {
                       placeholder="https://..."
                       maxLength={500}
                     />
-                    <div style={styles.charCount}>{formData.competitorUrl.length}/500 characters</div>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '6px' }}>
+                      <div style={{ fontSize: "12px", color: "#94a3b8" }}>A page to benchmark keywords against.</div>
+                      <div style={{ ...styles.charCount, marginTop: 0 }}>{formData.competitorUrl.length}/500 characters</div>
+                    </div>
                   </Labeled>
 
                   {/* <Labeled label="Output Format" required={false} help="Defines how generated results are displayed or exported." styles={styles}>
@@ -1972,7 +1986,7 @@ const SeoKeywordMetaTagGeneratorForm = () => {
                     suggestions: keywordSuggestions,
                     showSuggestions: showIncludeKeywordSuggestions,
                     setShowSuggestions: setShowIncludeKeywordSuggestions,
-                    help: "Terms that must appear in the output.",
+                    help: "",
                     maxLength: 100,
                     maxTags: 30,
                   })}
@@ -1986,26 +2000,27 @@ const SeoKeywordMetaTagGeneratorForm = () => {
                     suggestions: keywordSuggestions,
                     showSuggestions: showExcludeKeywordSuggestions,
                     setShowSuggestions: setShowExcludeKeywordSuggestions,
-                    help: "Terms the output must avoid.",
+                    help: "",
                     maxLength: 100,
                     maxTags: 30,
                   })}
-
-                 <Labeled
-  label="Custom Instructions / AI Guidance"
-  required={false}
-  help="Extra rules — format, focus, banned phrases."
-  styles={styles}
->
-  <textarea
-    style={{ ...styles.textarea, minHeight: "100px" }}
-    value={formData.customInstructions || ""}
-    onChange={(e) => setFormData((p) => ({ ...p, customInstructions: e.target.value }))}
-    placeholder="Any specific guidance for the AI (format, focus, forbidden phrases, etc.)"
-    maxLength={3000}
-  />
-  <div style={styles.charCount}>{(formData.customInstructions || "").length}/3000 characters</div>
-</Labeled>
+                  <Labeled
+                  label="Custom Instructions / AI Guidance"
+                  required={false}
+                  styles={styles}
+                >
+                  <textarea
+                    style={{ ...styles.textarea, minHeight: "100px" }}
+                    value={formData.customInstructions || ""}
+                    onChange={(e) => setFormData((p) => ({ ...p, customInstructions: e.target.value }))}
+                    placeholder="Any specific guidance for the AI (format, focus, forbidden phrases, etc.)"
+                    maxLength={3000}
+                  />
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '6px' }}>
+                    <div style={{ fontSize: "12px", color: "#94a3b8" }}></div>
+                    <div style={{ ...styles.charCount, marginTop: 0 }}>{(formData.customInstructions || "").length}/3000 characters</div>
+                  </div>
+                </Labeled>
                 </>
               )}
 
