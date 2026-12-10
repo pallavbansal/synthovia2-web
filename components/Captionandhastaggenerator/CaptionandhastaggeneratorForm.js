@@ -1179,7 +1179,6 @@ const Captionandhastaggeneratorform = () => {
         flexWrap: 'wrap',
         justifyContent: 'space-between',
         gap: COLUMN_GAP,
-        marginBottom: '8px',
         width: '100%'
     };
     const colHalfStyle = {
@@ -1187,7 +1186,6 @@ const Captionandhastaggeneratorform = () => {
     };
     const colFullStyle = {
         width: '100%',
-        marginBottom: '8px',
     };
 
 

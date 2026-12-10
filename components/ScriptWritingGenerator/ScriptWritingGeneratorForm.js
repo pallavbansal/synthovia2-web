@@ -249,7 +249,7 @@ const ScriptWritingGeneratorForm = () => {
             color: '#94a3b8'
         },
         formGroup: {
-            marginBottom: '20px'
+            marginBottom: '4px'
         },
         label: {
             display: 'block',

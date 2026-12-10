@@ -47,7 +47,8 @@ const AdCopyGeneratorPage = () => {
           [data-dashboard-layout='new'] .rbt-card-body .row {
             display: flex;
             flex-wrap: wrap;
-            gap: 16px;
+            column-gap: 16px;
+            row-gap: 4px;
           }
           [data-dashboard-layout='new'] .rbt-card-body .col-12 {
             width: 100%;

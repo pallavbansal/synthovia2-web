@@ -59,7 +59,8 @@ const CopywritingAssistantPage = () => {
           [data-dashboard-layout='new'] .rbt-panel-wrapper .row {
             display: flex;
             flex-wrap: wrap;
-            gap: 16px;
+            column-gap: 16px;
+            row-gap: 4px;
           }
           [data-dashboard-layout='new'] .rbt-dashboard-content .col-12,
           [data-dashboard-layout='new'] .rbt-panel-wrapper .col-12 {
